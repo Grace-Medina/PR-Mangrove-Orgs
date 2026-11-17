@@ -14,9 +14,12 @@
 
     <div id="map" style="height: 500px;"></div>
     <script>
-    // Center on Puerto Rico (approximate center coordinates)
+    // 1. Create the map FIRST
+    var map = L.map('map').setView([18.2, -66.4], 9);
+
+    // 2. Define the tile layers (no .addTo yet)
     var streetMap = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '© OpenStreetMap contributors'
+        attribution: '© OpenStreetMap contributors'
     });
 
     var topoMap = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
@@ -24,10 +27,10 @@
         attribution: 'Map data: © OpenStreetMap contributors, SRTM | Map style: © OpenTopoMap'
     });
 
-    // Add one as the default
+    // 3. Add ONE layer as the default
     topoMap.addTo(map);
 
-    // Add a control to switch between them
+    // 4. Add the toggle control
     L.control.layers({
         "Topographic": topoMap,
         "Street Map": streetMap
