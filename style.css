@@ -30,16 +30,18 @@ a:hover{
     margin: 0 auto;
 }
 
+/*PLEASE SHOW CHANGES!!!!*/
+
 .org-card{
-    flex: 1 1 250px;        /* grow, shrink, base width 250px */
-    max-width: 320px;       /* stops cards from getting too wide */
+    flex: 1 1 250px;        
+    max-width: 320px;       
     border-radius: 15px;
     background-color: antiquewhite;
     height: 200px;
     text-align: center;
     padding: 5px;
-    overflow-wrap: break-word;   /* wraps long words/URLs */
-    word-wrap: break-word;       /* older-browser fallback */
+    overflow-wrap: break-word;   
+    word-wrap: break-word;       
 }
 
 .org-card:hover{
