@@ -21,19 +21,25 @@ a:hover{
     border-radius: 15px;
 }
 
-.org-grid{
+.org-grid {
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
     justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
 .org-card{
+    flex: 1 1 250px;        /* grow, shrink, base width 250px */
+    max-width: 320px;       /* stops cards from getting too wide */
     border-radius: 15px;
     background-color: antiquewhite;
     height: 200px;
     text-align: center;
     padding: 5px;
+    overflow-wrap: break-word;   /* wraps long words/URLs */
+    word-wrap: break-word;       /* older-browser fallback */
 }
 
 .org-card:hover{
