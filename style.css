@@ -21,6 +21,12 @@ a:hover{
     border-radius: 15px;
 }
 
+.org-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
 .org-card{
     border-radius: 15px;
     background-color: antiquewhite;
