@@ -14,10 +14,10 @@
 
     <div id="map" style="height: 500px;"></div>
     <script>
-    // 1. Create the map FIRST
+    //Create the map FIRST
     var map = L.map('map').setView([18.2, -66.4], 9);
 
-    // 2. Define the tile layers (no .addTo yet)
+    //Define the tile layers (no .addTo yet)
     var streetMap = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '© OpenStreetMap contributors'
     });
@@ -27,14 +27,22 @@
         attribution: 'Map data: © OpenStreetMap contributors, SRTM | Map style: © OpenTopoMap'
     });
 
-    // 3. Add ONE layer as the default
+    //Add ONE layer as the default
     topoMap.addTo(map);
 
-    // 4. Add the toggle control
+    //Add the toggle control
     L.control.layers({
-        "Topographic": topoMap,
-        "Street Map": streetMap
+        "Street Map": streetMap,
+        "Topographic": topoMap
     }).addTo(map);
+
+    //Icon creation
+    const leaf_icon = L.icon({
+        iconUrl: "images/leaf_icon.jpg",
+        iconSize: [32,32],
+        iconAnchor: [16,32],
+        popupAnchor: [0, -32]
+    });
 
     //CRES PR Location Marker
     L.marker([18.4508,-66.0579]).addTo(map)
@@ -76,7 +84,8 @@
         .bindPopup('<b>Scuba Dogs Society</b><br>Environment Cleaning');
 
     //Vieques Trust Location Markers
-    L.marker([18.095251083374023,-65.47343444824219]).addTo(map)
+    L.marker([18.095251083374023,-65.47343444824219], {icon: leaf_icon})
+        .addTo(map)
         .bindPopup('<b>Vieques Conservation and Historical Trust</b><br>Biolumescent and Mangrove Conservation');
 
     </script>
@@ -97,49 +106,49 @@
         <div class="org-card">
             <h3>BoriCorps</h3>
             <p>Jobos, PR & San Germán, PR - Youth Education & Conservation</p>
-            <a href="https://boricorps.wildapricot.org/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://boricorps.wildapricot.org/" target="_blank" rel="noopener noreferrer"><u>Click For Website</u></a>
         </div>
 
          <div class="org-card">
             <h3>Caras con Causa</h3>
             <p>Mangrove restoration</p>
-            <a href="https://carasconcausa.org/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://carasconcausa.org/" target="_blank" rel="noopener noreferrer"><u>Click For Website</u></a>
         </div>
 
         <div class="org-card">
             <h3>Corporación Piñones Se Integra (COPI)</h3>
             <p> Loíza,PR - Mangrove restoration</p>
-            <a href="https://copipr.com/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://copipr.com/" target="_blank" rel="noopener noreferrer"><u>Click For Website</u></a>
         </div>
 
         <div class="org-card">
             <h3>Organización Pro Ambiente Sustentable Inc. (OPAS)</h3>
             <p>Environmental Education</p>
-            <a href="https://www.opaspr.org/en" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://www.opaspr.org/en" target="_blank" rel="noopener noreferrer"><u>Click For Website</u></a>
         </div>
 
         <div class="org-card">
             <h3>Para La Naturaleza</h3>
             <p>Conservation</p>
-            <a href="https://www.paralanaturaleza.org/en/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://www.paralanaturaleza.org/en/" target="_blank" rel="noopener noreferrer"><u>Click for Website</u></a>
         </div>
 
         <div class="org-card">
             <h3>Scuba Dogs Society</h3>
             <p>Rincón, PR - Ocean Cleaning</p>
-            <a href="https://scubadogssociety.org/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://scubadogssociety.org/" target="_blank" rel="noopener noreferrer"><u>Click For Website</u></a>
         </div>
 
         <div class="org-card">
             <h3>Vida Mariana UPR</h3>
             <p>Aguadilla, PR - [place holder]]</p>
-            <a href="https://www.facebook.com/vida.aguadilla/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://www.facebook.com/vida.aguadilla/" target="_blank" rel="noopener noreferrer"><u>Click For Website</u></a>
         </div>
 
         <div class="org-card">
             <h3>Vieques Conservation and Historical Trust</h3>
             <p>Mangrove restoration</p>
-            <a href="https://www.vcht.org/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a href="https://www.vcht.org/" target="_blank" rel="noopener noreferrer"><u>Click For Website</u></a>
         </div>
     </div>
 
