@@ -38,14 +38,14 @@
 
     //Icon creation
     const leaf_icon = L.icon({
-        iconUrl: "images/leaf_icon.jpg",
+        iconUrl: "images/leaf_icon.png",
         iconSize: [32,32],
         iconAnchor: [16,32],
         popupAnchor: [0, -32]
     });
 
     //CRES PR Location Marker
-    L.marker([18.4508,-66.0579]).addTo(map)
+    L.marker([18.4508,-66.0579], {icon: red}).addTo(map)
         .bindPopup('<b>CRES PR</b><br>Mangrove Nursery and Conservation');
 
     //Para Le Naturaleza Mangrove Nursery Location Marker
