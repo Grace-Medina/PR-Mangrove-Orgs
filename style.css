@@ -21,6 +21,10 @@ a:hover{
     border-radius: 15px;
 }
 
+.red-marker{
+    filter:hue-rotate(140deg);
+}
+
 .org-grid {
     display: flex;
     flex-wrap: wrap;
