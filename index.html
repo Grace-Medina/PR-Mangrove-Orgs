@@ -40,7 +40,7 @@
     const leaf_icon = L.icon({
         iconUrl: "images/leaf_icon.png",
         iconSize: [75,75],
-        iconAnchor: [15,42],
+        iconAnchor: [10,52],
         popupAnchor: [0, -32]
     });
 
@@ -95,6 +95,9 @@
         .addTo(map)
         .bindPopup('<b>Vieques Conservation and Historical Trust</b><br>Biolumescent and Mangrove Conservation<br><a href="https://www.vcht.org/" target="_blank" rel="noopener noreferrer">Webstie Link</a>');
 
+    L.marker([17.9767, -67.0122],{icon: leaf_icon})
+        .addTo(map)
+        .bindPopup('<b>La Parguera Nature Reserve</b><br>Lajas Nature Reserve<br>')
     </script>
     
     <h2>List of Organizations</h2>
