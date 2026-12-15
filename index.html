@@ -44,43 +44,50 @@
         popupAnchor: [0, -32]
     });
 
+    const redPin = L.divIcon({
+    className: 'red-pin-wrapper',
+    html: '<div class="red-pin-shape"></div>',
+    iconSize: [30, 42],
+    iconAnchor: [15, 42]
+    });
+
     //CRES PR Location Marker
-    L.marker([18.4508,-66.0579], {className: 'red-marker'}).addTo(map)
+    L.marker([18.4508,-66.0579],{ icon: redPin }).addTo(map)
         .bindPopup('<b>CRES PR</b><br>Mangrove Nursery and Conservation<br><a href="https://www.crespr.org/" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
     //Para Le Naturaleza Mangrove Nursery Location Marker
-    L.marker([18.381591736054403,-65.62028678769339]).addTo(map)
+    L.marker([18.381591736054403,-65.62028678769339],{ icon: redPin }).addTo(map)
         .bindPopup('<b>Para La Naturaleza</b><br>Mangrove Nursery<br><a href="https://www.paralanaturaleza.org/en/" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
     //Vida Mariana UPR Aguadilla Location Marker
-    L.marker([18.442903518676758,-67.15234375]).addTo(map)
+    L.marker([18.442903518676758,-67.15234375],{ icon: redPin }).addTo(map)
         .bindPopup('<b>Vida Marina UPR Aguadilla</b><br>Center for Conservation and Ecological Restoration<br><a href="https://www.facebook.com/vida.aguadilla/" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
     //Pro-CEN Location Marker
-    L.marker([18.351395084191928,-65.68811498622205]).addTo(map)
+    L.marker([18.351395084191928,-65.68811498622205],{ icon: redPin }).addTo(map)
         .bindPopup('<b>Coalición Pro Corredor Ecológico Del Noreste</b><br>Nature Reserve<br><a href="https://www.corredorecologicodelnoreste.org/" target="_blank" rel="noopener noreferrer">Website Link<a>');
 
     //COPI PR Location Marker
-    L.marker([18.43134,-65.88016]).addTo(map)
+    L.marker([18.43134,-65.88016],{ icon: redPin }).addTo(map)
         .bindPopup('<b>Corporación Piñones Se Integra (COPI)</b><br>Mangrove Planting and Awareness<br><a href="https://copipr.com/" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
     //OPAS Location Marker
-    L.marker([18.4024687,-66.0695725]).addTo(map)
+    L.marker([18.4024687,-66.0695725],{ icon: redPin }).addTo(map)
         .bindPopup('<b>Organización Pro Ambiente Sustenable Inc. (OPAS)</b><br>Environmental Education<br><a href="https://www.opaspr.org/en" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
     //BoriCorps Location Markers
-    L.marker([18.0798344,-67.0034479]).addTo(map)
+    L.marker([18.0798344,-67.0034479],{ icon: redPin }).addTo(map)
         .bindPopup('<b>BoriCorps San Germán Center</b><br>Youth Environmental Education<br><a href="https://boricorps.wildapricot.org/" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
-    L.marker([18.514387130737305,-67.0752944946289]).addTo(map)
+    L.marker([18.514387130737305,-67.0752944946289],{ icon: redPin }).addTo(map)
         .bindPopup('<b>BoriCorps Jobos Reserve</b><br>Environmental Conservation<br><a href="https://boricorps.wildapricot.org/" target="_blank" rel="noopener noreferrer">Website Link</a>')
     
     //Caras Con Causa Location Markers
-    L.marker([18.4396906,-66.1247765]).addTo(map)
+    L.marker([18.4396906,-66.1247765],{ icon: redPin }).addTo(map)
         .bindPopup('<b>Caras Con Causa</b><br>[placeholder]<br><a href="https://carasconcausa.org/" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
     //Scuba Dogs Society Location Markers
-    L.marker([18.4249207,-66.0791502]).addTo(map)
+    L.marker([18.4249207,-66.0791502],{ icon: redPin }).addTo(map)
         .bindPopup('<b>Scuba Dogs Society</b><br>Environment Cleaning<br><a href="https://scubadogssociety.org/" target="_blank" rel="noopener noreferrer">Website Link</a>');
 
     //Vieques Trust Location Markers
